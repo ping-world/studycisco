@@ -2,7 +2,7 @@
 
 A single-file, front-end-only web application built for studying the **Cisco CCNP Enterprise ENARSI (300-410)** certification.
 
-Instead of requiring API keys, servers, or paid API billing, ENARSI Study Hub uses a **copy-and-paste workflow** with your existing AI chat (such as Gemini Pro). The app generates tightly structured, blueprint-aligned study prompts, then parses, validates, stores, and grades the returned lessons, practice questions, and flashcards locally in your browser using deterministic JavaScript.
+Instead of requiring API keys, servers, or paid API billing, ENARSI Study Hub uses a **copy-and-paste workflow** with your existing AI chat. The app generates tightly structured, blueprint-aligned study prompts, then parses, validates, stores, and grades the returned lessons, practice questions, and flashcards locally in your browser using deterministic JavaScript.
 
 ---
 
