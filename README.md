@@ -1,0 +1,1 @@
+Single-file, front-end web app for Cisco CCNP ENARSI (300-410) prep—generates structured study and cross-check prompts, saves lessons locally, and runs offline quizzes and flashcards with zero API calls.
