@@ -47,7 +47,7 @@ Instead of requiring API keys, servers, or paid API billing, ENARSI Study Hub us
 ## Running Locally or Deploying on GitHub Pages
 
 ### Local Use
-1. Download `index.html` (or `enarsi-study-hub.html`).
+1. Download `index.html`.
 2. Open it directly in any modern browser (Safari, Chrome, Firefox, Edge).
 
 ### GitHub Pages (Recommended for iPhone / Cross-Device Access)
