@@ -1,15 +1,14 @@
-# ENARSI Study Hub
 
-A single-file, front-end-only web application built for studying the **Cisco CCNP Enterprise ENARSI (300-410)** certification.
+A single-file, front-end-only web application built for studying the **Cisco** certification.
 
-Instead of requiring API keys, servers, or paid API billing, ENARSI Study Hub uses a **copy-and-paste workflow** with your existing AI chat. The app generates tightly structured, blueprint-aligned study prompts, then parses, validates, stores, and grades the returned lessons, practice questions, and flashcards locally in your browser using deterministic JavaScript.
+Instead of requiring API keys, servers, or paid API billing, Study Hub uses a **copy-and-paste workflow** with your existing AI chat. The app generates tightly structured, blueprint-aligned study prompts, then parses, validates, stores, and grades the returned lessons, practice questions, and flashcards locally in your browser using deterministic JavaScript.
 
 ---
 
 ## Key Features
 
 * **Zero Network Requests & Zero Dependencies:** Single self-contained HTML file with inline CSS and JavaScript. No external CDNs, no frameworks, no tracking, and no API calls.
-* **Complete 26-Topic ENARSI Curriculum:** Covers all four official exam domains with search, subtopic selection, status tracking (`Not started`, `In progress`, `Done`), and a Recommended Study Order toggle.
+* **Complete 26-Topic Curriculum:** Covers all four official exam domains with search, subtopic selection, status tracking (`Not started`, `In progress`, `Done`), and a Recommended Study Order toggle.
 * **Structured Study Prompt Builders:** Generate tailored prompts for *Explain it*, *Worked example*, *Quiz me*, *Practice configuration*, *Troubleshooting*, *Quick revision*, *More questions*, *Evaluate my answer*, and *Follow-up*—calibrated by learner level (*Complete beginner*, *Some background*, *Exam prep*) and verification depth (*Standard*, *Thorough*).
 * **Deterministic Question & Flashcard Importer:** Automatically extracts machine-readable `QUIZ_START`/`QUIZ_END` and `FLASH_START`/`FLASH_END` blocks from pasted responses, validates structure and answer keys, skips duplicates, flags line-numbered formatting issues, and builds format-fix prompts when needed.
 * **Safe Offline Lesson Library:** Renders saved lessons using a strict `textContent`-only Markdown mini-renderer (never executes pasted HTML or scripts). Supports searchable full-text filtering, editable personal notes, and three status badges (*Understood*, *Cross-checked in a new chat*, *Checked against Cisco documentation*).
